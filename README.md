@@ -1,6 +1,6 @@
 # Hi 👋
 
-Hello, my name is Chris, I am currently a full-time student studying Kinesiology.
+Hello, my name is Chris.
 
 🌱 I'm currently learning to create my own website
 
