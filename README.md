@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+🌱 I'm currently learning to create my own website
+📫 Message me on Instagram @mister.lucky.dragon
+
 <!--
 **Misterluckydragon/Misterluckydragon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
