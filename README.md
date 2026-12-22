@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+# My name is Chris
+
 🌱 I'm currently learning to create my own website
 
 📫 Message me on Instagram @mister.lucky.dragon
