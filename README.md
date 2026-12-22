@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# My name is Chris
+# Hi, my name is Chris 👋
 
 🌱 I'm currently learning to create my own website
 
